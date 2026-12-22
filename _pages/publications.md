@@ -12,6 +12,12 @@ I am always happy to collaborate with researchers and practitioners; if you are 
 
 The full list of my publications is also available on [DBLP](https://dblp.org/pid/267/1919.html){% if site.author.googlescholar %} and [Google Scholar]({{ site.author.googlescholar }}){% endif %}.
 
+### 2027
+
+- Rethinking Bitcoin Scaling<br>
+*Orestis Alpos, Marko Vukolić.*<br>
+In Workshop on Coordination of Decentralized Finance, [CoDecFin 2027](https://fc27.ifca.ai/codecfin/) (at Financial Cryptography 2027). To appear.
+
 ### 2026
 
 - [Censorship-Resistant Sealed-Bid Auctions on Blockchains](https://eprint.iacr.org/2025/2127)<br>
