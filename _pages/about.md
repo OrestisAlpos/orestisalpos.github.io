@@ -11,15 +11,16 @@ redirect_from:
 Welcome to my page!
 
 I work on distributed systems and applied cryptography: I design protocols and take them all the way from theory to production.
-I am currently a technical consultant, working independently and through [Common Prefix](https://www.commonprefix.com/),
-where I do research, consulting, and engineering on blockchains, cryptography, and security.
+I am currently a lecturer at [HSLU](https://www.hslu.ch/en/) and an independent technical consultant.
 
+From 2024 to 2026, I worked at [Common Prefix](https://www.commonprefix.com/),
+where I did research, consulting, and engineering on blockchains, cryptography, and security.
 Some highlights of my work:
 
+- **[Bitcoin Scaling Labs](https://www.bitcoinscalinglabs.com/):** I am closely working with Bitcoin Scaling Labs, leading the design and architecture of Bitcoin-IPC,
+  which increases Bitcoin's throughput by 23x ([paper](https://arxiv.org/abs/2512.23439), [code](https://github.com/bitcoinscalinglabs)).
 - **[pod](https://pod.network/):** I co-designed pod, a layer-1 blockchain with optimal latency and censorship resistance.
   Our [paper](https://doi.org/10.4230/LIPIcs.DISC.2025.4) received the best student paper award at DISC 2025, and pod is now live on mainnet.
-- **[Bitcoin Scaling Labs](https://www.bitcoinscalinglabs.com/):** I lead the design and architecture of Bitcoin-IPC,
-  which increases Bitcoin's throughput by 23x ([paper](https://arxiv.org/abs/2512.23439), [code](https://github.com/bitcoinscalinglabs)).
 - **[Axelar](https://www.axelar.network/):** I co-architected Axelar's next-generation bridging protocol,
   improving cross-chain latency and throughput.
 
