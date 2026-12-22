@@ -173,15 +173,6 @@ kramdown:
   enable_coderay: false
 
 
-# Collections
-collections:
-  dances:
-    output: true
-    permalink: /folk-dances/dances/:path/
-  dances-zentroom:
-    output: false
-
-
 # Defaults
 defaults:
   # _posts
@@ -202,15 +193,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _dances
-  - scope:
-      path: ""
-      type: dances
-    values:
-      layout: dance
-      author_profile: false
-      sidebar:
-        nav: "folk-dances"
 
 # Sass/SCSS
 sass:

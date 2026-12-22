@@ -38,6 +38,6 @@ I obtained my BSc and MSc in computer science from the school of [Electrical and
 at [National Technical University of Athens](https://www.ntua.gr/en/).
 My master thesis was on network security with deep learning methods at the Netmode Lab.
 
-Concerning ~~hobbits~~hobbies, I enjoy dancing and I teach [Greek folk dances](/folk-dances/).
+Concerning ~~hobbits~~hobbies, I enjoy dancing and I teach Greek folk dances.
 I regularly watch the Lord of the Rings (and less regularly the first Hobbit film). I am also learning to play the violin.
 On a more refreshing side, I sometimes brew tasty beers. Cheers!
